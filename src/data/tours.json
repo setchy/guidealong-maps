@@ -64,7 +64,7 @@
     "title": "ALASKA BUNDLE",
     "category": "Bundle",
     "details": {
-      "description": "Alaska Bundle includes Sterling Highway and Seward Highway.",
+      "description": "Alaska bundle includes Alaska(All Routes), Alcan Highway,Skagway",
       "thumbnail": "https://guidealong.com/wp-content/uploads/2025/12/Anchorage-to-Homer-Trip-Planner-2.jpg",
       "audioPoints": "790+",
       "duration": "3 Destinations",
@@ -1164,10 +1164,10 @@
     "title": "ICELAND BUNDLE",
     "category": "Bundle",
     "details": {
-      "description": "Iceland Bundle includes Golden Circle, Snæfellsnes Peninsula, Reykjanes Peninsula, and Reykjavik.",
+      "description": "Iceland Bundle includes Golden Circle, South Coast, Snæfellsnes Peninsula, Reykjanes Peninsula, and Reykjavík.",
       "thumbnail": "https://guidealong.com/wp-content/uploads/2017/01/Kirkjufell-mountain.jpg",
-      "audioPoints": "645",
-      "duration": "4 Destinations",
+      "audioPoints": "945+",
+      "duration": "5 Destinations",
       "tourType": "Driving/Walking",
       "start": "",
       "location": ""
