@@ -64,7 +64,7 @@
     "title": "ALASKA BUNDLE",
     "category": "Bundle",
     "details": {
-      "description": "Alaska bundle includes Alaska(All Routes), Alcan Highway,Skagway",
+      "description": "The complete collection of all of our Alaska tours: Parks Highway, Seward Highway, Sterling Highway, ALCAN Highway (Alaska Section), and Skagway.",
       "thumbnail": "https://guidealong.com/wp-content/uploads/2025/12/Anchorage-to-Homer-Trip-Planner-2.jpg",
       "audioPoints": "790+",
       "duration": "3 Destinations",
@@ -81,8 +81,8 @@
   },
   {
     "url": "https://guidealong.com/tour/alaska-combo/",
-    "title": "ALASKA COMBO TOUR",
-    "category": "Bundle",
+    "title": "GREAT ALASKAN ROADTRIP (DENALI & KENAI FJORDS NATIONAL PARKS) TOUR",
+    "category": "Driving",
     "details": {
       "description": "Alaska has it all. So does this seamless drive covering all 500 miles of “the Last Frontier”: Parks Highway (South Half), Seward Highway, and Sterling Highway.",
       "thumbnail": "https://guidealong.com/wp-content/uploads/2025/12/Anchorage-To-Seward-Trip-Planner-4.jpg",
@@ -101,7 +101,7 @@
   },
   {
     "url": "https://guidealong.com/tour/alaskas-alcan-highway-tour/",
-    "title": "ALASKA’S ALCAN HIGHWAY TOUR",
+    "title": "ALCAN HIGHWAY (ALASKA SECTION) TOUR",
     "category": "Driving",
     "details": {
       "description": "Drive the 200-mile stretch of the Alaska Highway between Fairbanks and Tok on this adventure through the Alaskan interior.",
@@ -421,8 +421,8 @@
   },
   {
     "url": "https://guidealong.com/tour/bostons-freedom-trail-tour/",
-    "title": "BOSTON’S FREEDOM TRAIL TOUR",
-    "category": "Driving",
+    "title": "BOSTON’S FREEDOM TRAIL (HISTORIC WALK) TOUR",
+    "category": "Walking",
     "details": {
       "description": "Explore Boston’s Freedom Trail, featuring historic landmarks, Revolutionary War sites, and iconic stops like Boston Common, Paul Revere’s House, and the Bunker Hill Monument. Discover America’s fight for freedom!",
       "thumbnail": "https://guidealong.com/wp-content/uploads/2025/07/AWESOME-EXPERIENCES.jpg",
@@ -621,7 +621,7 @@
   },
   {
     "url": "https://guidealong.com/tour/cliff-walk/",
-    "title": "NEWPORT’S CLIFF WALK TOUR",
+    "title": "NEWPORT’S CLIFF WALK (SCENIC WALK) TOUR",
     "category": "Walking",
     "details": {
       "description": "Rugged cliffs, lavish Gilded Age architecture, and dramatic ocean views. They only come together in one place: Newport’s iconic Cliff Walk.",
@@ -641,7 +641,7 @@
   },
   {
     "url": "https://guidealong.com/tour/colonial-williamsburg-walking-tour/",
-    "title": "COLONIAL WILLIAMSBURG WALKING TOUR",
+    "title": "COLONIAL WILLIAMSBURG (HISTORIC WALK) WALKING TOUR",
     "category": "Walking",
     "details": {
       "description": "Revolutionary America comes to life on the historic streets of Colonial Williamsburg",
@@ -841,7 +841,7 @@
   },
   {
     "url": "https://guidealong.com/tour/edinburgh-old-town-walking-tour/",
-    "title": "EDINBURGH’S OLD TOWN WALKING TOUR",
+    "title": "EDINBURGH’S OLD TOWN (WIZARDING WALK) WALKING TOUR",
     "category": "Walking",
     "details": {
       "description": "Explore Edinburgh’s Old Town, from Victoria Street and Greyfriars Kirkyard to Edinburgh Castle, and discover historic landmarks, hidden closes, and local stories linked to J.K. Rowling’s time in the city.",
@@ -1621,7 +1621,7 @@
   },
   {
     "url": "https://guidealong.com/tour/nashville/",
-    "title": "NASHVILLE WALKING TOUR",
+    "title": "NASHVILLE (COUNTRY MUSIC WALK) WALKING TOUR",
     "category": "Walking",
     "details": {
       "description": "Discover the heart of country music on this two-mile, one-way walking tour in downtown Nashville.",
@@ -1641,7 +1641,7 @@
   },
   {
     "url": "https://guidealong.com/tour/natchez-trace-parkway/",
-    "title": "NATCHEZ TRACE PARKWAY TOUR",
+    "title": "NATCHEZ TRACE PARKWAY (NORTH SECTION) TOUR",
     "category": "Driving",
     "details": {
       "description": "A drive along the Natchez Trace Parkway is a journey through time, history, and the natural beauty of the American South.",
@@ -1781,7 +1781,7 @@
   },
   {
     "url": "https://guidealong.com/tour/old-san-juan-walking-tour/",
-    "title": "OLD SAN JUAN WALKING TOUR",
+    "title": "SAN JUAN’S OLD CITY (HISTORIC WALK) WALKING TOUR",
     "category": "Walking",
     "details": {
       "description": "Experience San Juan’s historic charm on a scenic walk through Old San Juan, where colourful colonial streets, oceanfront fortresses, and centuries of Caribbean history create an unforgettable adventure.",
@@ -2021,7 +2021,7 @@
   },
   {
     "url": "https://guidealong.com/tour/puerto-vallarta-walking-tour/",
-    "title": "PUERTO VALLARTA WALKING TOUR",
+    "title": "PUERTO VALLARTA (SCENIC WALK) WALKING TOUR",
     "category": "Walking",
     "details": {
       "description": "Vibrant Coastal Charm. As you explore, you’ll stroll along scenic waterfronts, discover colorful neighborhoods, and hear stories of the culture, history, and local life that shape Puerto Vallarta.",
@@ -2201,8 +2201,8 @@
   },
   {
     "url": "https://guidealong.com/tour/salem-witch-trials-tour/",
-    "title": "SALEM TOUR",
-    "category": "Driving",
+    "title": "SALEM (WITCH TRIALS WALK) TOUR",
+    "category": "Walking",
     "details": {
       "description": "Explore Salem on a walk through the historic sites, including the Old Burying Point Cemetery, the Witch Trials Memorial, the Old Town Hall, and more.",
       "thumbnail": "https://guidealong.com/wp-content/uploads/2025/10/The-Witch-House.jpg",
@@ -2221,8 +2221,8 @@
   },
   {
     "url": "https://guidealong.com/tour/salzburg/",
-    "title": "SALZBURG TOUR",
-    "category": "Driving",
+    "title": "SALZBURG (SOUND OF MUSIC WALK) TOUR",
+    "category": "Walking",
     "details": {
       "description": "Discover Salzburg: from “Sound of Music” spots to Von Trapp family history, princely palaces, and centuries of history",
       "thumbnail": "https://guidealong.com/wp-content/uploads/2026/07/Salzburg-Sound-of-Music.jpg",
@@ -2241,7 +2241,7 @@
   },
   {
     "url": "https://guidealong.com/tour/santa-fe/",
-    "title": "SANTA FE WALK TOUR",
+    "title": "SANTA FE (CITY WALK) WALK TOUR",
     "category": "Walking",
     "details": {
       "description": "Explore Santa Fe’s rich history on a walking tour of its vibrant plazas and iconic landmarks, including the oldest U.S. church, Loretto Chapel, and Santa Fe Plaza.",
@@ -2341,7 +2341,7 @@
   },
   {
     "url": "https://guidealong.com/tour/skagway-fontier-town-walking-tour/",
-    "title": "SKAGWAY: FRONTIER TOWN WALK TOUR",
+    "title": "SKAGWAY (HISTORIC WALK) WALK TOUR",
     "category": "Walking",
     "details": {
       "description": "Walk through Skagway, the historic gold-rush town surrounded by forbidding mountains and calm rivers within Alaska’s Inside Passage.",
