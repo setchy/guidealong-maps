@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/refresh-tours.yml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
-        - 'peter-evans/create-pull-request@v8.1.5'
+        - 'peter-evans/create-pull-request@v8.1.6'
         - 'pnpm/setup@v3.2.0'
     '.github/workflows/renovate.yml': []
     '.github/workflows/test.yml':
@@ -29,9 +29,9 @@ dependencies:
         commit: 'sha1-e7477775783ea5526144ba13e8db5eec57747ce8'
         owner_id: 74027027
         repo_id: 320929718
-    'peter-evans/create-pull-request@v8.1.5':
-        ref: 'v8.1.5'
-        commit: 'sha1-e5b5aa8e18f676760a46ca8f5678522165749f77'
+    'peter-evans/create-pull-request@v8.1.6':
+        ref: 'v8.1.6'
+        commit: 'sha1-9f65713476493cc4f5e5936bffc153e912e103d6'
         owner_id: 18365890
         repo_id: 197176365
     'pnpm/setup@v3.2.0':
